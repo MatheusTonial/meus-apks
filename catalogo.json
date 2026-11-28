@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:24:16.311Z",
+  "updatedAt": "2026-11-28T22:18:53.922Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -142,7 +142,7 @@
       "sizeBytes": 70788914,
       "builtAt": "2026-11-28T16:02:48.535Z",
       "notes": [
-        "1.5.0: tema Grafite"
+        "1.5.1: botão laranja claro também no modo escuro"
       ]
     },
     {
@@ -151,11 +151,11 @@
       "description": "Lê a nota do mercado, guarda os preços e ajuda a montar a lista de compras.",
       "icon": "cart-outline",
       "color": "#5F6F3A",
-      "versionName": "1.4.0",
-      "versionCode": 7,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/mercadinho-7/mercadinho-1.4.0-7.apk",
-      "sizeBytes": 135282693,
-      "builtAt": "2026-11-28T15:14:42.930Z",
+      "versionName": "1.4.1",
+      "versionCode": 8,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/mercadinho-8/mercadinho-1.4.1-8.apk",
+      "sizeBytes": 135282709,
+      "builtAt": "2026-11-28T22:18:53.371Z",
       "notes": [
         "1.4.1: botão principal em #ff8a3d também no modo escuro"
       ]
