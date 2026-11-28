@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:35:01.917Z",
+  "updatedAt": "2026-11-28T22:52:09.563Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -136,11 +136,11 @@
       "description": "Este app: instala e atualiza os outros.",
       "icon": "apps",
       "color": "#bd4b00",
-      "versionName": "1.5.0",
-      "versionCode": 10,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/apkhub-10/apkhub-1.5.0-10.apk",
-      "sizeBytes": 70788914,
-      "builtAt": "2026-11-28T16:02:48.535Z",
+      "versionName": "1.5.1",
+      "versionCode": 11,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/apkhub-11/apkhub-1.5.1-11.apk",
+      "sizeBytes": 70788910,
+      "builtAt": "2026-11-28T22:52:09.032Z",
       "notes": [
         "1.5.1: botão laranja claro também no modo escuro"
       ]
