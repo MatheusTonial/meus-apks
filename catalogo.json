@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:53:59.725Z",
+  "updatedAt": "2026-11-28T23:29:51.487Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -22,13 +22,13 @@
       "description": "Player de audiolivros a partir de uma pasta do celular.",
       "icon": "headphones",
       "color": "#8D6E63",
-      "versionName": "1.1.0",
-      "versionCode": 9,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/audiobooks-9/audiobooks-1.1.0-9.apk",
-      "sizeBytes": 74079614,
-      "builtAt": "2026-11-15T17:10:59.706Z",
+      "versionName": "1.2.0",
+      "versionCode": 10,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/audiobooks-10/audiobooks-1.2.0-10.apk",
+      "sizeBytes": 74201618,
+      "builtAt": "2026-11-28T23:29:50.948Z",
       "notes": [
-        "Widget \"Livro atual\", app atual e build pelo GitHub Actions"
+        "1.2.0: tema Grafite"
       ]
     },
     {
