@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:09:04.190Z",
+  "updatedAt": "2026-11-29T11:59:40.641Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -97,13 +97,13 @@
       "description": "Controle de gastos com limites por categoria e gráficos.",
       "icon": "wallet-outline",
       "color": "#A8751B",
-      "versionName": "9.3",
-      "versionCode": 13,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/controlefinanceiro-13/controlefinanceiro-9.3-13.apk",
-      "sizeBytes": 22971907,
-      "builtAt": "2026-11-14T17:18:08.110Z",
+      "versionName": "9.4",
+      "versionCode": 14,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/controlefinanceiro-14/controlefinanceiro-9.4-14.apk",
+      "sizeBytes": 22968749,
+      "builtAt": "2026-11-29T11:59:26.389Z",
       "notes": [
-        "Recebe gastos do Mercadinho (IMPORTAR_GASTO)"
+        "9.4: tema Grafite"
       ]
     },
     {
@@ -112,11 +112,11 @@
       "description": "Leitura rápida de livros (EPUB, MOBI, TXT), palavra por palavra.",
       "icon": "book-open-page-variant-outline",
       "color": "#6D4C41",
-      "versionName": "1.1",
-      "versionCode": 2,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/fastread-2/fastread-1.1-2.apk",
-      "sizeBytes": 28626996,
-      "builtAt": "2026-11-12T21:30:31.671Z",
+      "versionName": "1.2",
+      "versionCode": 3,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/fastread-3/fastread-1.2-3.apk",
+      "sizeBytes": 28626980,
+      "builtAt": "2026-11-29T12:01:07.983Z",
       "notes": [
         "icone no padrao dos apps (laranja com glifo creme) e versao 1.1"
       ]
