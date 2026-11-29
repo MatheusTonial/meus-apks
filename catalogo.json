@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:28:05.549Z",
+  "updatedAt": "2026-11-29T13:42:21.920Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -139,11 +139,11 @@
       "description": "Quanto tempo você passou em cada app, por dia, semana e hora.",
       "icon": "timer-sand",
       "color": "#bd4b00",
-      "versionName": "1.0.2",
-      "versionCode": 3,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/tempodetela-3/tempodetela-1.0.2-3.apk",
-      "sizeBytes": 17165143,
-      "builtAt": "2026-11-29T13:03:28.431Z",
+      "versionName": "1.0.3",
+      "versionCode": 4,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/tempodetela-4/tempodetela-1.0.3-4.apk",
+      "sizeBytes": 17164979,
+      "builtAt": "2026-11-29T13:42:19.289Z",
       "notes": [
         "Widget com o mesmo fundo dos widgets dos outros apps"
       ]
@@ -160,7 +160,7 @@
       "sizeBytes": 70789390,
       "builtAt": "2026-11-29T13:28:04.894Z",
       "notes": [
-        "1.5.2: atualizações no topo do Painel e menos espaço no cabeçalho"
+        "Catálogo embutido com Hub 1.5.2 e Tempo de tela 1.0.2"
       ]
     },
     {
