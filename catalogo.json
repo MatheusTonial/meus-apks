@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:29:51.487Z",
+  "updatedAt": "2026-11-29T00:09:04.190Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -52,11 +52,14 @@
       "description": "Liga o PC pela rede.",
       "icon": "power",
       "color": "#A23B2A",
-      "versionName": "1.0.0",
-      "versionCode": 2,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/wakeonlan-2/wakeonlan-1.0.0-2.apk",
-      "sizeBytes": 68213034,
-      "builtAt": "2026-11-08T12:06:05.376Z"
+      "versionName": "1.1.0",
+      "versionCode": 3,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/wakeonlan-3/wakeonlan-1.1.0-3.apk",
+      "sizeBytes": 68307026,
+      "builtAt": "2026-11-29T00:09:02.593Z",
+      "notes": [
+        "Build do APK pelo GitHub Actions"
+      ]
     },
     {
       "package": "com.matheustonial.clima",
@@ -142,7 +145,7 @@
       "sizeBytes": 70788910,
       "builtAt": "2026-11-28T22:52:09.032Z",
       "notes": [
-        "1.5.1: botão laranja claro também no modo escuro"
+        "Wake on LAN: APK pelo GitHub Actions"
       ]
     },
     {
