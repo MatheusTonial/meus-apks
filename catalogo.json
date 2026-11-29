@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:03:33.798Z",
+  "updatedAt": "2026-11-29T13:28:05.549Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -145,7 +145,7 @@
       "sizeBytes": 17165143,
       "builtAt": "2026-11-29T13:03:28.431Z",
       "notes": [
-        "Corrige tempo por app e mantém a aba Semana ao tocar num dia"
+        "Widget com o mesmo fundo dos widgets dos outros apps"
       ]
     },
     {
@@ -154,13 +154,13 @@
       "description": "Este app: instala e atualiza os outros.",
       "icon": "apps",
       "color": "#bd4b00",
-      "versionName": "1.5.1",
-      "versionCode": 11,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/apkhub-11/apkhub-1.5.1-11.apk",
-      "sizeBytes": 70788910,
-      "builtAt": "2026-11-28T22:52:09.032Z",
+      "versionName": "1.5.2",
+      "versionCode": 12,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/apkhub-12/apkhub-1.5.2-12.apk",
+      "sizeBytes": 70789390,
+      "builtAt": "2026-11-29T13:28:04.894Z",
       "notes": [
-        "Wake on LAN: APK pelo GitHub Actions"
+        "1.5.2: atualizações no topo do Painel e menos espaço no cabeçalho"
       ]
     },
     {
