@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:59:40.641Z",
+  "updatedAt": "2026-11-29T12:01:21.975Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -118,7 +118,7 @@
       "sizeBytes": 28626980,
       "builtAt": "2026-11-29T12:01:07.983Z",
       "notes": [
-        "icone no padrao dos apps (laranja com glifo creme) e versao 1.1"
+        "1.2: tema Grafite"
       ]
     },
     {
