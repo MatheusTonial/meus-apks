@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:42:21.920Z",
+  "updatedAt": "2026-11-29T14:48:59.543Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -145,7 +145,7 @@
       "sizeBytes": 17164979,
       "builtAt": "2026-11-29T13:42:19.289Z",
       "notes": [
-        "Widget com o mesmo fundo dos widgets dos outros apps"
+        "1.0.3: widget só com o nome dos apps, sem ícone"
       ]
     },
     {
@@ -160,7 +160,7 @@
       "sizeBytes": 70789390,
       "builtAt": "2026-11-29T13:28:04.894Z",
       "notes": [
-        "Catálogo embutido com Hub 1.5.2 e Tempo de tela 1.0.2"
+        "Catálogo embutido com Tempo de tela 1.0.3"
       ]
     },
     {
@@ -169,13 +169,13 @@
       "description": "Lê a nota do mercado, guarda os preços e ajuda a montar a lista de compras.",
       "icon": "cart-outline",
       "color": "#5F6F3A",
-      "versionName": "1.4.1",
-      "versionCode": 8,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/mercadinho-8/mercadinho-1.4.1-8.apk",
-      "sizeBytes": 135282709,
-      "builtAt": "2026-11-28T22:18:53.371Z",
+      "versionName": "1.4.2",
+      "versionCode": 9,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/mercadinho-9/mercadinho-1.4.2-9.apk",
+      "sizeBytes": 135282745,
+      "builtAt": "2026-11-29T14:48:58.771Z",
       "notes": [
-        "1.4.1: botão principal em #ff8a3d também no modo escuro"
+        "1.4.2: dia da semana junto da data na aba Compras"
       ]
     }
   ]
