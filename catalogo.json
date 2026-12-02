@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:52:14.436Z",
+  "updatedAt": "2026-12-02T14:06:47.008Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -37,13 +37,13 @@
       "description": "Lembretes com notificação no horário certo.",
       "icon": "bell-outline",
       "color": "#3E2723",
-      "versionName": "1.4.2",
-      "versionCode": 15,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/reminderapp-15/reminderapp-1.4.2-15.apk",
-      "sizeBytes": 107344934,
-      "builtAt": "2026-11-28T21:03:28.275Z",
+      "versionName": "1.5.0",
+      "versionCode": 16,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/reminderapp-16/reminderapp-1.5.0-16.apk",
+      "sizeBytes": 107362243,
+      "builtAt": "2026-12-02T14:06:46.025Z",
       "notes": [
-        "Guarda o artefato do APK por 1 dia em vez de 30"
+        "1.5.0: widget de calendário mensal com os lembretes"
       ]
     },
     {
