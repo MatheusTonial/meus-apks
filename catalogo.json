@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:21:20.873Z",
+  "updatedAt": "2026-12-08T17:24:11.018Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -37,11 +37,11 @@
       "description": "Lembretes com notificação no horário certo.",
       "icon": "bell-outline",
       "color": "#3E2723",
-      "versionName": "1.6.0",
-      "versionCode": 18,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/reminderapp-18/reminderapp-1.6.0-18.apk",
-      "sizeBytes": 107367827,
-      "builtAt": "2026-12-07T17:04:22.035Z",
+      "versionName": "1.7.0",
+      "versionCode": 19,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/reminderapp-19/reminderapp-1.7.0-19.apk",
+      "sizeBytes": 107376867,
+      "builtAt": "2026-12-08T17:24:10.224Z",
       "notes": [
         "1.7.0: feriados nacionais no calendário e virada do dia à meia-noite"
       ]
