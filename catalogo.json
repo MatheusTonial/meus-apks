@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:02:08.613Z",
+  "updatedAt": "2026-12-09T11:09:22.161Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -136,14 +136,14 @@
     {
       "package": "com.tonial.tempodetela",
       "name": "Tempo de tela",
-      "description": "Tempo em cada app por dia, semana e hora, mais dados móveis, Wi‑Fi e permissões por app.",
+      "description": "Tempo em cada app, dados móveis, Wi‑Fi, bateria e uso de localização, câmera, microfone e Bluetooth por app.",
       "icon": "timer-sand",
       "color": "#bd4b00",
-      "versionName": "1.1.0",
-      "versionCode": 5,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/tempodetela-5/tempodetela-1.1.0-5.apk",
-      "sizeBytes": 17230515,
-      "builtAt": "2026-12-08T17:43:51.234Z",
+      "versionName": "1.2.0",
+      "versionCode": 6,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/tempodetela-6/tempodetela-1.2.0-6.apk",
+      "sizeBytes": 17404740,
+      "builtAt": "2026-12-09T11:08:59.233Z",
       "notes": [
         "1.0.3: widget só com o nome dos apps, sem ícone"
       ]
