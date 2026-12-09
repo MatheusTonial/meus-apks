@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:09:22.161Z",
+  "updatedAt": "2026-12-09T12:44:26.126Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -82,13 +82,13 @@
       "description": "Divide o salário em potes e mostra quanto dá para gastar hoje.",
       "icon": "cash-multiple",
       "color": "#bd4b00",
-      "versionName": "1.7.5",
-      "versionCode": 22,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/financas-22/financas-1.7.5-22.apk",
-      "sizeBytes": 72702832,
-      "builtAt": "2026-12-08T17:41:19.646Z",
+      "versionName": "1.8.0",
+      "versionCode": 23,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/financas-23/financas-1.8.0-23.apk",
+      "sizeBytes": 78875981,
+      "builtAt": "2026-12-09T12:44:24.694Z",
       "notes": [
-        "1.7.5: \"Sai do pote\" recolhido em Mais opções"
+        "1.8.0: aba Análise"
       ]
     },
     {
