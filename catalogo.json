@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:46:33.161Z",
+  "updatedAt": "2026-12-18T21:51:08.382Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -114,6 +114,7 @@
       "color": "#bd4b00",
       "versionName": "1.2.0",
       "versionCode": 6,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/treino-6/treino-1.2.0-6.apk",
       "builtAt": "2026-12-18T21:46:32.315Z",
       "notes": [
         "Vários grupos por exercício, reordenar no treino e teclado sem esconder campos"
@@ -127,6 +128,8 @@
       "color": "#A8751B",
       "versionName": "9.4",
       "versionCode": 14,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/controlefinanceiro-14/controlefinanceiro-9.4-14.apk",
+      "sizeBytes": 22968749,
       "builtAt": "2026-11-29T11:59:26.389Z",
       "notes": [
         "9.4: tema Grafite"
@@ -140,6 +143,8 @@
       "color": "#6D4C41",
       "versionName": "1.2",
       "versionCode": 3,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/fastread-3/fastread-1.2-3.apk",
+      "sizeBytes": 28626980,
       "builtAt": "2026-11-29T12:01:07.983Z",
       "notes": [
         "1.2: tema Grafite"
@@ -153,6 +158,8 @@
       "color": "#5B7B4A",
       "versionName": "1.3.1",
       "versionCode": 5,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/economia-5/economia-1.3.1-5.apk",
+      "sizeBytes": 17248987,
       "builtAt": "2026-11-28T22:53:58.326Z"
     },
     {
@@ -163,6 +170,8 @@
       "color": "#bd4b00",
       "versionName": "1.2.0",
       "versionCode": 6,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/tempodetela-6/tempodetela-1.2.0-6.apk",
+      "sizeBytes": 17404740,
       "builtAt": "2026-12-09T11:08:59.233Z",
       "notes": [
         "1.0.3: widget só com o nome dos apps, sem ícone"
