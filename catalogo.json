@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:51:08.382Z",
+  "updatedAt": "2026-12-18T21:53:02.412Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -115,6 +115,7 @@
       "versionName": "1.2.0",
       "versionCode": 6,
       "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/treino-6/treino-1.2.0-6.apk",
+      "sizeBytes": 29,
       "builtAt": "2026-12-18T21:46:32.315Z",
       "notes": [
         "Vários grupos por exercício, reordenar no treino e teclado sem esconder campos"
