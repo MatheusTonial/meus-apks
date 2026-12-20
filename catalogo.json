@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:53:02.412Z",
+  "updatedAt": "2026-12-20T22:39:49.466Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -112,13 +112,13 @@
       "description": "Treinos da academia série a série, com descanso, evolução de carga e recordes.",
       "icon": "dumbbell",
       "color": "#bd4b00",
-      "versionName": "1.2.0",
-      "versionCode": 6,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/treino-6/treino-1.2.0-6.apk",
-      "sizeBytes": 29,
-      "builtAt": "2026-12-18T21:46:32.315Z",
+      "versionName": "1.3.0",
+      "versionCode": 7,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/treino-7/treino-1.3.0-7.apk",
+      "sizeBytes": 77760457,
+      "builtAt": "2026-12-20T22:39:48.883Z",
       "notes": [
-        "Vários grupos por exercício, reordenar no treino e teclado sem esconder campos"
+        "Treino livre: começa em branco e pode virar treino novo"
       ]
     },
     {
@@ -190,7 +190,7 @@
       "sizeBytes": 70789390,
       "builtAt": "2026-11-29T13:28:04.894Z",
       "notes": [
-        "Catálogo embutido com Mercadinho 1.4.3"
+        "Treino e Jornada no Hub, catálogo atualizado"
       ]
     },
     {
