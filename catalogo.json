@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:54:09.668Z",
+  "updatedAt": "2026-12-29T15:04:40.590Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -112,13 +112,13 @@
       "description": "Treinos da academia série a série, com descanso, evolução de carga e recordes.",
       "icon": "dumbbell",
       "color": "#bd4b00",
-      "versionName": "1.4.0",
-      "versionCode": 8,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/treino-8/treino-1.4.0-8.apk",
-      "sizeBytes": 77762653,
-      "builtAt": "2026-12-25T20:32:27.474Z",
+      "versionName": "1.5.0",
+      "versionCode": 9,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/treino-9/treino-1.5.0-9.apk",
+      "sizeBytes": 77764001,
+      "builtAt": "2026-12-29T15:04:40.012Z",
       "notes": [
-        "Busca por nome ou grupo, remover exercício não iniciado e semana no domingo"
+        "Repetições propagam nas séries, exercício entra com a última vez e contagem de exercícios"
       ]
     },
     {
