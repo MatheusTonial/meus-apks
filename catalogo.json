@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:36:57.580Z",
+  "updatedAt": "2026-12-31T13:39:33.895Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -82,11 +82,11 @@
       "description": "Divide o salário em potes e mostra quanto dá para gastar hoje.",
       "icon": "cash-multiple",
       "color": "#bd4b00",
-      "versionName": "1.9.0",
-      "versionCode": 24,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/financas-24/financas-1.9.0-24.apk",
-      "sizeBytes": 78900737,
-      "builtAt": "2026-12-29T12:54:09.054Z",
+      "versionName": "1.10.0",
+      "versionCode": 25,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/financas-25/financas-1.10.0-25.apk",
+      "sizeBytes": 78926609,
+      "builtAt": "2026-12-31T13:39:33.385Z",
       "notes": [
         "1.10.0: categoria automática, busca, limite por categoria e restaurar"
       ]
