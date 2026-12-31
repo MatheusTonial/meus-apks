@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:45:38.435Z",
+  "updatedAt": "2026-12-31T13:14:13.790Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -10,6 +10,7 @@
       "versionName": "1.1.1",
       "versionCode": 6,
       "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/todo-list-6/todo-list-1.1.1-6.apk",
+      "sizeBytes": 96908351,
       "builtAt": "2026-11-28T20:59:52.176Z",
       "notes": [
         "Guarda o artefato do APK por 1 dia em vez de 30"
@@ -39,6 +40,7 @@
       "versionName": "1.7.0",
       "versionCode": 19,
       "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/reminderapp-19/reminderapp-1.7.0-19.apk",
+      "sizeBytes": 107376867,
       "builtAt": "2026-12-08T17:24:10.224Z",
       "notes": [
         "1.7.0: feriados nacionais no calendário e virada do dia à meia-noite"
@@ -65,13 +67,13 @@
       "description": "Clima agora e previsão de 7 dias dos seus lugares.",
       "icon": "weather-partly-cloudy",
       "color": "#bd4b00",
-      "versionName": "1.4.0",
-      "versionCode": 13,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/clima-13/clima-1.4.0-13.apk",
-      "sizeBytes": 78559151,
-      "builtAt": "2026-12-01T20:52:13.323Z",
+      "versionName": "1.5.0",
+      "versionCode": 14,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/clima-14/clima-1.5.0-14.apk",
+      "sizeBytes": 78673521,
+      "builtAt": "2026-12-31T13:14:13.147Z",
       "notes": [
-        "1.4.0: horário do pôr do sol no widget"
+        "1.6.0: notificações separadas, gráficos com abas, sol e lua e três widgets novos"
       ]
     },
     {
@@ -113,6 +115,7 @@
       "versionName": "1.5.0",
       "versionCode": 9,
       "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/treino-9/treino-1.5.0-9.apk",
+      "sizeBytes": 77764001,
       "builtAt": "2026-12-29T15:04:40.012Z",
       "notes": [
         "Repetições propagam nas séries, exercício entra com a última vez e contagem de exercícios"
