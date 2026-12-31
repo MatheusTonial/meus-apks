@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:14:13.790Z",
+  "updatedAt": "2026-12-31T13:36:57.580Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -67,11 +67,11 @@
       "description": "Clima agora e previsão de 7 dias dos seus lugares.",
       "icon": "weather-partly-cloudy",
       "color": "#bd4b00",
-      "versionName": "1.5.0",
-      "versionCode": 14,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/clima-14/clima-1.5.0-14.apk",
-      "sizeBytes": 78673521,
-      "builtAt": "2026-12-31T13:14:13.147Z",
+      "versionName": "1.6.0",
+      "versionCode": 15,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/clima-15/clima-1.6.0-15.apk",
+      "sizeBytes": 79276150,
+      "builtAt": "2026-12-31T13:36:57.061Z",
       "notes": [
         "1.6.0: notificações separadas, gráficos com abas, sol e lua e três widgets novos"
       ]
@@ -88,7 +88,7 @@
       "sizeBytes": 78900737,
       "builtAt": "2026-12-29T12:54:09.054Z",
       "notes": [
-        "1.9.0: períodos (viagem, reforma…) e teclado sem cobrir campos"
+        "1.10.0: categoria automática, busca, limite por categoria e restaurar"
       ]
     },
     {
