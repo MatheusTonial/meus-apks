@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:39:33.895Z",
+  "updatedAt": "2026-12-31T14:15:49.727Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -82,13 +82,13 @@
       "description": "Divide o salário em potes e mostra quanto dá para gastar hoje.",
       "icon": "cash-multiple",
       "color": "#bd4b00",
-      "versionName": "1.10.0",
-      "versionCode": 25,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/financas-25/financas-1.10.0-25.apk",
-      "sizeBytes": 78926609,
-      "builtAt": "2026-12-31T13:39:33.385Z",
+      "versionName": "1.11.0",
+      "versionCode": 26,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/financas-26/financas-1.11.0-26.apk",
+      "sizeBytes": 78954261,
+      "builtAt": "2026-12-31T14:15:48.921Z",
       "notes": [
-        "1.10.0: categoria automática, busca, limite por categoria e restaurar"
+        "1.11.0: mapa de calor na Análise e lançamento pela notificação do Nubank"
       ]
     },
     {
