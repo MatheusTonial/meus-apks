@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:04:40.590Z",
+  "updatedAt": "2026-12-31T12:45:38.435Z",
   "apps": [
     {
       "package": "com.matheustonial.todo_list",
@@ -10,7 +10,6 @@
       "versionName": "1.1.1",
       "versionCode": 6,
       "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/todo-list-6/todo-list-1.1.1-6.apk",
-      "sizeBytes": 96908351,
       "builtAt": "2026-11-28T20:59:52.176Z",
       "notes": [
         "Guarda o artefato do APK por 1 dia em vez de 30"
@@ -40,7 +39,6 @@
       "versionName": "1.7.0",
       "versionCode": 19,
       "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/reminderapp-19/reminderapp-1.7.0-19.apk",
-      "sizeBytes": 107376867,
       "builtAt": "2026-12-08T17:24:10.224Z",
       "notes": [
         "1.7.0: feriados nacionais no calendário e virada do dia à meia-noite"
@@ -98,12 +96,12 @@
       "icon": "flag-checkered",
       "color": "#bd4b00",
       "versionName": "1.0.0",
-      "versionCode": 3,
-      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/jornada-3/jornada-1.0.0-3.apk",
-      "sizeBytes": 72966556,
-      "builtAt": "2026-12-14T00:15:29.869Z",
+      "versionCode": 4,
+      "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/jornada-4/jornada-1.0.0-4.apk",
+      "sizeBytes": 72968352,
+      "builtAt": "2026-12-31T12:45:37.535Z",
       "notes": [
-        "Widgets Hoje e Nível na tela inicial (formato preencher)"
+        "Hábito de uma vez por período fica marcado até o período virar"
       ]
     },
     {
@@ -115,7 +113,6 @@
       "versionName": "1.5.0",
       "versionCode": 9,
       "apkUrl": "https://github.com/MatheusTonial/meus-apks/releases/download/treino-9/treino-1.5.0-9.apk",
-      "sizeBytes": 77764001,
       "builtAt": "2026-12-29T15:04:40.012Z",
       "notes": [
         "Repetições propagam nas séries, exercício entra com a última vez e contagem de exercícios"
